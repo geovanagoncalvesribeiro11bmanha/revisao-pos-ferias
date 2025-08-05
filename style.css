@@ -4,3 +4,8 @@ form {
     max-width: 20rem;
     gap: 1rem;
 }
+
+p{
+    max-width: 20rem;
+    margin-inline: auto;
+}
